@@ -1,6 +1,6 @@
 # US case law: The trial and other courts of Delaware
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Delaware, United States, which global-law reads at `united-states/delaware-other-courts/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the trial and other courts of Delaware, United States, which global-law reads at `united-states/delaware/other-courts/caselaw/`.
 
 Every published opinion of the trial and other courts of Delaware in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 9,577 decisions from 1770-02-01 to the end of the source (Del., A.2d, Del. Ch., Del. Cas., A.3d, Wheel. Cr. Cas.).
